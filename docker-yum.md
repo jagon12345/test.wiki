@@ -20,3 +20,12 @@ Your transaction was saved, rerun it with:
  yum load-transaction /tmp/yum_save_tx.2018-07-30.02-27.ImzVjR.yumtx
 The command '/bin/sh -c yum install nginx' returned a non-zero code: 1
 
+#docker exec -it cotainerid bash
+
+ping www.baidu.com
+ping: www.baidu.com: Name or service not known
+
+curl -i "http://www.baidu.com"
+curl: (6) Could not resolve host: www.baidu.com; Unknown error
+
+yum install works fine with vpn.
